@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# Chrome profile (contains WhatsApp session — do NOT commit)
+whatsapp_chrome_profile/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# User data files
+*.csv
+*.xlsx
+!sample/sample_contacts.xlsx
